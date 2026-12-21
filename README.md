@@ -90,6 +90,10 @@ Flexible low-code tool for building synthetic data generation pipelines, with su
 
 An open-source pipeline for turning GitHub repositories into test-validated coding tasks. It discovers repositories, builds reproducible Docker environments, and generates tasks through extensible adapters. A feature-development adapter is included, with a unified CLI for data generation, agent inference, and evaluation.
 
+#### [regllm](https://github.com/esploro-group/regllm)
+
+A Python command-line tool that turns regulation text into question-and-answer records for fine-tuning and testing. By default it writes records from fixed templates, so the same input gives the same output; it can optionally ask a model you configure for extra scenario questions. Every record cites its source provision and a hash of the source text, and train and test records are kept apart. It exports files for Hugging Face TRL, Azure AI Foundry, Amazon Bedrock, Vertex AI and other services. Early-stage.
+
 #### [llm-swarm](https://github.com/huggingface/llm-swarm)
 
 > Manage scalable open LLM inference endpoints in Slurm clusters
