@@ -90,6 +90,12 @@ Flexible low-code tool for building synthetic data generation pipelines, with su
 
 An open-source pipeline for turning GitHub repositories into test-validated coding tasks. It discovers repositories, builds reproducible Docker environments, and generates tasks through extensible adapters. A feature-development adapter is included, with a unified CLI for data generation, agent inference, and evaluation.
 
+#### [iMario Validity Benchmark](https://github.com/laugherxiao/imario-benchmark)
+
+> Open, offline-reproducible benchmark evaluating how closely synthetic survey audiences match real human response distributions.
+
+Ships frozen, SHA-256 checksummed question banks across 11 populations (Pew ATP, Pew Global Attitudes, CGSS, ANES open-ended, Stack Overflow Developer Survey — 922 questions and ~47,000 real respondents), full per-person synthetic answers, and a zero-dependency Python scorer (`score.py`) computing raw 1−TV and 1−MAE. Includes public [methodology and interactive results](https://imario.ai/synthetic-audience-benchmark).
+
 #### [llm-swarm](https://github.com/huggingface/llm-swarm)
 
 > Manage scalable open LLM inference endpoints in Slurm clusters
